@@ -320,3 +320,10 @@ DATA: 27 novembre 2026
 TIMELINE: Aggiunto un pensiero.  
 TAG: Pensieri
 ---
+DATA:  01 dicembre 2026
+PENSIERO: Oggi bella giornata, ☀️ soleggiata, tanto casino in ufficio, speriamo che finisca presto che voglio correre a casa a giocare a GTA 6, molto interessante , ma a livello di gameplay mi ricorda molto Red Dead Redemption 2. Io non sono mai stato un fan degli open word, ma sta volta stranamente è diverso, penso che sia per Lucia e Jason, sono nella stessa loro situazione, con le differenze del caso ovviamente, Marta grazie a Dio non è mai stata in prigione per fortuna, intendo a livello di complicità, alla Bonnie e Clyde, o qualcosa del genere, comunque bel gioco, non vedo l'ora di tornare a casa, per fortuna che me lo ha regalato Marta, perché adesso a livello economico il mio conto sta' piangendo. Dai forza e coraggio che è solo martedì, e l'unica cosa ricca sono solo i miei sentimenti.  
+---
+DATA: 01 dicembre 2026
+TIMELINE: Aggiunto un pensiero.  
+TAG: Pensieri
+---
