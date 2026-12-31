@@ -334,3 +334,10 @@ DATA: 04 dicembre 2026
 TIMELINE: Aggiunto un pensiero.  
 TAG: Pensieri
 ---
+DATA: 31 dicembre 2026
+TIMELINE: Aggiunto un pensiero.  
+TAG: Pensieri
+---
+DATA:  31 dicembre 2026
+PENSIERO: Woooooooo, è passato così tanto tempo, vediamo se mi ricordo ancora come si fa. Sono successe tante cose, tanti cambiamenti, tante nuove sfide aperte e alcune che sono state chiuse, da qui in avanti sarà tutto nuovo, in cuor mio spero solo che la vita scorra lenta e tranquilla, come piace viverla a me. Cosa altro dire, questo è l'ultimo post dell'anno, spero solo che non sia l'ultimo e soprattutto che le nostre vite possano essere piene di tranquillità e soddisfazione per tutti gli anni prossimi e a seguire. #Forza&Coraggio
+---
